@@ -1,0 +1,15 @@
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+extend-include = ["*.ipynb"]
+
+
+[tool.ruff.lint]
+select = [
+  "E",   # pycodestyle
+  "F",   # Pyflakes
+  "RET", # flake8-return
+  "B",   # flake8-bugbear
+  "I",   # isort
+]
+
